@@ -1,12 +1,12 @@
-# Gilbert (Lu)
+# Gilbert Lu (Gilbert)
 
-**IT & IoT Student, Software Developer & Creative Technologist** — Kuala Lumpur, Malaysia (originally from Batam, Indonesia)
+**IT & IoT Student, Software Developer & Creative Technologist** — Kuala Lumpur, Malaysia
 
 I study Information Technology (Honours), specializing in the Internet of Things at **Asia Pacific University of Technology & Innovation (APU)**. I am co-founder of **Webtinous** and have worked on 60+ live events — building event photobooth software, camera workflows, studio operations systems, ESP32 hardware experiments, and live visual productions.
 
 ## Official Portfolio & Work
 
-- 🌐 **Portfolio:** [gilbertportfolio.com](https://gilbertportfolio.com/)
+- 🌐 **Portfolio:** [Gilbert Lu — gilbertportfolio.com](https://gilbertportfolio.com/)
 - 🛠️ **The Lab (Software, Hardware & IoT):** [gilbertportfolio.com/lab](https://gilbertportfolio.com/lab)
 - 📷 **Studio (Photography & Visual Direction):** [gilbertportfolio.com/studio](https://gilbertportfolio.com/studio)
 - 📄 **About, Résumé & Contact:** [gilbertportfolio.com/contact](https://gilbertportfolio.com/contact)
@@ -20,6 +20,7 @@ I study Information Technology (Honours), specializing in the Internet of Things
 
 ## Connect
 
+- **Dev.to:** [dev.to/gilbertlu](https://dev.to/gilbertlu)
 - **LinkedIn:** [linkedin.com/in/gilbert177777](https://www.linkedin.com/in/gilbert177777/)
 - **Instagram:** [@gilbert_rth](https://www.instagram.com/gilbert_rth/)
 - **Email:** gilbert177777@gmail.com
